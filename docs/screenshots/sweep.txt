@@ -1,0 +1,18 @@
+Gain sweep results  14:05:12  (scored on the weakest site; top 3 measured 3x)
+
+     preset             LNA   MIX   VGA       Cibolo  New Braunf      Seguin  Smithson V    weakest
+BEST sensitivity 18      14    12    10      22.6 dB     13.2 dB      7.4 dB      6.3 dB     6.3 dB (x3)
+     linearity 21        14    12    13      21.6 dB     13.7 dB      6.2 dB      6.7 dB     6.2 dB
+     sensitivity 17      14    11     9      22.0 dB     12.5 dB      6.9 dB      6.2 dB     6.2 dB (x3)
+     linearity 19        14    11    11      22.0 dB     13.8 dB      6.6 dB      5.9 dB     5.9 dB
+     sensitivity 15      14    10     7      20.5 dB     11.3 dB      7.0 dB      5.7 dB     5.7 dB
+     sensitivity 19      14    12    11      22.8 dB     13.9 dB      8.8 dB      5.6 dB     5.6 dB (x3)
+now  linearity 17        12     8    11      20.9 dB     11.7 dB      6.5 dB      5.2 dB     5.2 dB
+     linearity 20        14    12    12      21.9 dB     12.6 dB      8.1 dB      5.2 dB     5.2 dB
+     sensitivity 13      14     9     5      18.5 dB      9.2 dB      4.6 dB      5.2 dB     4.6 dB
+     sensitivity 16      14    10     8      20.9 dB     12.8 dB      6.1 dB      4.4 dB     4.4 dB
+
+  Best: sensitivity 18 = LNA 14, MIX 12, VGA 10   (weakest site 6.3 dB)
+  Tie: 6 settings are within 1 dB of the best on the weakest site. Least gain among them (more headroom): sensitivity 15.
+
+  keys: u use best and go back to the live view   any other key: back to the live view

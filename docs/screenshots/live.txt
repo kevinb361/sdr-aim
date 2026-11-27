@@ -1,0 +1,14 @@
+700 MHz antenna aiming  14:05:12
+
+  Cibolo           █████████████████████·········   21 dB  Excellent • steady   best 22 dB   CC 770.06875 MHz (carrier-checked)
+  New Braunfels    ███████████···················   11 dB  OK        • steady   best 12 dB   CC 769.66875 MHz (carrier-checked)
+  Seguin           █████·························    5 dB  Poor      ▼ worse    best 9 dB   CC 769.26875 MHz (carrier-checked)
+  Smithson Valley  █████·························    5 dB  Weak      • steady   best 6 dB   CC 774.08125 MHz (carrier-checked)
+
+  Weakest: Seguin 5 dB (Poor)   - turn slowly, pause a few seconds, keep it rising without dropping the others.
+
+  Gain: LNA 12  MIX 8  VGA 11     no near-full-scale samples seen
+
+  Power reading only: a decoder's control-channel SNR is the final word.
+
+  keys: a gain sweep   c re-check channels   l/L LNA -/+   m/M MIX -/+   v/V VGA -/+   r reset best   q quit

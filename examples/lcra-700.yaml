@@ -1,0 +1,53 @@
+# EXAMPLE CONFIG: copy it to your own file and adapt it. Nothing here is a default.
+#
+# This is the setup sdr-aim grew out of: four LCRA 700 MHz sites (public control-channel frequencies) on an Airspy R2
+# at 771.5 MHz, 10 MS/s. Replace the radio, center frequency and the systems/sites with your own.
+title: 700 MHz antenna aiming
+
+radio:
+  backend: airspy_rx            # airspy_rx | soapy | synthetic
+  center_mhz: 771.5
+  rate: 10000000
+  # airspy_rx backend: with no serial, airspy_rx uses the first Airspy it finds. With several radios attached, add:
+  #   airspy_rx:
+  #     serial: "0x0123456789ABCDEF"   # a made-up value: use the serial `airspy_info` prints for your radio
+  soapy:                        # used when backend is soapy, or with --remote
+    # With no serial, SoapySDR opens the first Airspy. To pick one of several, append ",serial=<yours>" and confirm
+    # the spelling with `SoapySDRUtil --find` first.
+    args: "driver=airspy"
+    remote_driver: airspy
+  gains:
+    model: auto                 # Airspy R2/Mini -> libairspy linearity/sensitivity tables; else a per-stage grid
+    initial: {LNA: 12, MIX: 8, VGA: 11}
+
+measure:
+  nfft: 65536                   # 152.6 Hz bins at 10 MS/s
+  frames: 8                     # FFTs averaged per screen update
+  channel_width_khz: 12         # a 12.5 kHz P25 channel
+  read_timeout_s: 3
+  clip_limit: 0.001             # fraction of near-full-scale I/Q samples that disqualifies a gain
+
+verify:
+  seconds: 6
+  on_db: 3
+  on_fraction: 0.95
+  clear_db: 3
+
+sweep:
+  log: ~/sdr-aim-sweep.txt
+
+systems:
+  - name: LCRA 700
+    sites:
+      - name: Cibolo
+        control_channels_mhz: [770.06875, 771.04375, 771.61875, 772.41875, 773.21875, 774.16875, 774.74375]
+        usual_cc_mhz: 770.06875
+      - name: New Braunfels
+        control_channels_mhz: [769.66875]
+        usual_cc_mhz: 769.66875
+      - name: Seguin
+        control_channels_mhz: [769.26875, 770.15625, 770.44375, 771.34375, 772.16875, 772.81875, 773.88125]
+        usual_cc_mhz: 769.26875
+      - name: Smithson Valley
+        control_channels_mhz: [774.08125, 773.04375, 773.33125, 773.79375, 774.54375]
+        usual_cc_mhz: 774.08125
